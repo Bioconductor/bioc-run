@@ -165,6 +165,7 @@ if [ "$provider" == "ghcr.io" ]; then
 else
     biocdocker=bioconductor/bioconductor_docker:"$version"
 fi
+echo "Pulling image: $biocdocker"
 docker pull $biocdocker
 DOCKER_RPKGS="$HOME/.docker-$version-packages"
 R_LIBS='/usr/local/lib/R/host-site-library:/usr/local/lib/R/site-library:/usr/local/lib/R/library'
